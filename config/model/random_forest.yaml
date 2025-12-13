@@ -1,0 +1,12 @@
+# Random Forest model configuration
+
+model:
+  name: random_forest
+  params:
+    n_estimators: 100
+    max_depth: null
+    min_samples_split: 2
+    min_samples_leaf: 1
+    max_features: sqrt
+    random_state: ${random_state}
+    n_jobs: -1

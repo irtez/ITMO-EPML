@@ -1,0 +1,8 @@
+# Default data configuration
+
+data:
+  raw_path: data/CarPrice_Assignment.csv
+  processed_path: data/processed
+  test_size: 0.2
+  random_state: ${random_state}
+  target_column: price

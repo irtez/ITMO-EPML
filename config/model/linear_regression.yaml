@@ -1,0 +1,8 @@
+# Linear Regression model configuration
+
+model:
+  name: linear_regression
+  params:
+    fit_intercept: true
+    copy_X: true
+    n_jobs: -1
